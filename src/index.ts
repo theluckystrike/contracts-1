@@ -12,7 +12,7 @@ export {
   ImmutableERC721MintByIdAbi,
   ImmutableERC1155Abi,
   PaymentSplitterAbi,
-} from "./abis";
+} from "./abis.js";
 
 export {
   CHAIN_ID,
@@ -27,6 +27,6 @@ export {
   OPERATOR_ALLOWLIST,
   CONTRACT_FACTORY,
   IMMUTABLE_SWAP_PROXY,
-} from "./addresses";
+} from "./addresses.js";
 
-export type { ChainId } from "./addresses";
+export type { ChainId } from "./addresses.js";
